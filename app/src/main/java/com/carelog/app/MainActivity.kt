@@ -525,7 +525,7 @@ class MainActivity : Activity() {
         setText(initialValue)
         this.inputType = inputType
         textSize = 16f
-        singleLine = inputType != InputType.TYPE_CLASS_TEXT
+        setSingleLine(inputType != InputType.TYPE_CLASS_TEXT)
     }
 
     private fun dialogFields(vararg fields: EditText): ScrollView =
