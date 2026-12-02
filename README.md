@@ -31,7 +31,7 @@ The app does not require an account or a network connection. Profile details are
 4. Choose an Android emulator or connect a device with USB debugging enabled.
 5. Select the `app` run configuration and press **Run**.
 
-This repository currently does not include the Gradle wrapper. Android Studio can sync and build the project using its configured Gradle installation.
+The project is configured for Gradle 9.5.0 in `gradle/wrapper/gradle-wrapper.properties`, which is required by the Android Gradle Plugin version used here. If Android Studio reports a missing Gradle class during sync, check **Settings > Build, Execution, Deployment > Build Tools > Gradle** and ensure the project uses Gradle 9.5.0 or newer. This repository does not currently include the Gradle wrapper launch scripts.
 
 ## Build a debug APK
 
